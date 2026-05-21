@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.env/
+*.pyc
+outputs/live/*.sqlite
+outputs/live/*.sqlite-*
+outputs/live/*.pid
+outputs/results/*
+outputs/trades/*
+outputs/equity_curves/*
+outputs/logs/*
+!outputs/results/.gitkeep
+!outputs/trades/.gitkeep
+!outputs/equity_curves/.gitkeep
+!outputs/logs/.gitkeep

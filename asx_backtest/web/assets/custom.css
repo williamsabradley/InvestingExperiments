@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f7f9;
+    color: #202124;
+}
+
+.page {
+    padding: 24px;
+}
+
+.header {
+    margin-bottom: 18px;
+}
+
+.header h1 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    letter-spacing: 0;
+}
+
+.header p {
+    margin: 0;
+    color: #5f6368;
+}
+
+.warning {
+    margin-top: 10px;
+    color: #8a4b00;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.card-grid,
+.winner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.metric-card {
+    background: white;
+    border: 1px solid #e4e7ec;
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.metric-title {
+    font-size: 12px;
+    color: #5f6368;
+    margin-bottom: 6px;
+}
+
+.metric-value {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    background: white;
+    border: 1px solid #e4e7ec;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 20px;
+}
+
+.control label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.winner-section,
+.chart-section,
+.table-section {
+    background: white;
+    border: 1px solid #e4e7ec;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.winner-section h2,
+.table-section h2 {
+    margin-top: 0;
+}
+
+.winner-section h3 {
+    margin-bottom: 10px;
+}

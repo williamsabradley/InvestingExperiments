@@ -1,0 +1,24 @@
+# Python caches and test state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtual environments
+.env/
+venv/
+.venv/
+
+# ASX backtest runtime outputs
+asx_backtest/.env/
+asx_backtest/.pytest_cache/
+asx_backtest/outputs/live/*.sqlite
+asx_backtest/outputs/live/*.sqlite-*
+asx_backtest/outputs/live/*.pid
+asx_backtest/outputs/results/*
+asx_backtest/outputs/trades/*
+asx_backtest/outputs/equity_curves/*
+asx_backtest/outputs/logs/*
+!asx_backtest/outputs/results/.gitkeep
+!asx_backtest/outputs/trades/.gitkeep
+!asx_backtest/outputs/equity_curves/.gitkeep
+!asx_backtest/outputs/logs/.gitkeep

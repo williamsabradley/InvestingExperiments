@@ -1,0 +1,64 @@
+initial_capital: 10000
+salary: 100000
+
+strategy:
+  moving_average_days: 200
+  confirmation_days: 5
+  stocks_per_trial: 5
+
+benchmark:
+  enabled: true
+  ticker: A200
+  name: A200
+  exclude_from_random_universe: true
+  model: tradeable_instrument_200dma
+
+weights:
+  min_weight: 0.10
+  max_weight: 0.40
+  step: 0.05
+
+random_search:
+  min_years: 20
+  max_years: 30
+  seed: 42
+  tax_models:
+    - no_tax
+    - current_cgt
+    - proposed_indexation_cgt
+  dashboard_equity_points: 150
+  commit_every_trials: 1
+
+brokerage:
+  model: commsec_cdia
+
+tax:
+  current_tax_table: data/tax_rates/australian_resident_tax_rates.csv
+  cpi_file: data/cpi/australia_cpi_quarterly.csv
+  proposed_indexation_mode: counterfactual_all_history
+  indexation_loss_mode: real_gains_nominal_losses
+
+data:
+  price_dir: data/prices
+  universe_file: data/universes/asx_universe.csv
+  use_mock_data_if_empty: true
+  mock_start_date: "1994-01-03"
+  mock_end_date: "2026-05-21"
+  mock_seed: 7
+  mock_tickers:
+    - BHP
+    - CBA
+    - CSL
+    - WES
+    - MQG
+    - WOW
+    - TLS
+    - RIO
+    - NAB
+    - ANZ
+    - WBC
+    - QAN
+    - WDS
+    - GMG
+    - ALL
+    - REA
